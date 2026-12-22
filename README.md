@@ -2,6 +2,8 @@
 
 The last bowl of noodles has gone cold. A watchman is missing. Across the river, a paper lantern has begun to cry.
 
+https://github.com/user-attachments/assets/e1700035-d4ac-402c-8219-298f94b7ff4a
+
 **[Download Mac installer · Kyoto Noir 2.0.1](https://github.com/maesil-9/kyoto-noir/releases/download/v2.0.1/Kyoto-Noir-2.0.1-arm64.dmg)**  
 [Release notes and SHA-256](https://github.com/maesil-9/kyoto-noir/releases/tag/v2.0.1) · [Original browser edition](https://kyoto-noir-1867.lionaltku.chatgpt.site/) · [2.0 ZIP](https://github.com/maesil-9/kyoto-noir/releases/tag/v2.0.0) · [Mac 1.0 archive](https://github.com/maesil-9/kyoto-noir/releases/tag/v1.0.0)
 
